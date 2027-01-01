@@ -38,11 +38,11 @@ svg { background: #1C1917 !important; }</style>
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="400.3636461168043" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="400.3636461168043" y="0" width="43.759747963135275" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="444.1233940799396" y="0" width="15.104641926505753" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="459.22803600644534" y="0" width="0.48781594871784295" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="459.7158519551632" y="0" width="0.28414804483681355" height="8" fill="#384d54"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="403.2643913698888" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="403.2643913698888" y="0" width="41.63124960743672" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="444.8956409773255" y="0" width="14.369943784938132" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="459.2655847622637" y="0" width="0.464088311035739" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="459.7296730732994" y="0" width="0.2703269267005841" height="8" fill="#384d54"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -54,8 +54,8 @@ svg { background: #1C1917 !important; }</style>
                                 TypeScript
                             </div>
                             <small>
-                                <div>2.11 MB</div>
-                                <div>87.04%</div>
+                                <div>2.23 MB</div>
+                                <div>87.67%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -67,7 +67,7 @@ svg { background: #1C1917 !important; }</style>
                             </div>
                             <small>
                                 <div>79.5 kB</div>
-                                <div>3.28%</div>
+                                <div>3.12%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -93,7 +93,7 @@ svg { background: #1C1917 !important; }</style>
                             </div>
                             <small>
                                 <div>230 kB</div>
-                                <div>9.51%</div>
+                                <div>9.05%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -105,7 +105,7 @@ svg { background: #1C1917 !important; }</style>
                             </div>
                             <small>
                                 <div>2.57 kB</div>
-                                <div>0.11%</div>
+                                <div>0.1%</div>
                             </small>
                         </div>
                     </section>
